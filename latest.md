@@ -1,9 +1,9 @@
-# Whoop snapshot (UTC 2026-11-29 13:30)
+# Whoop snapshot (UTC 2026-11-29 14:00)
 
 Latest recovery (2026-11-29T12:59:04.222Z): score 58.0%, HRV 86.31794 ms, RHR 58.0 bpm
 Latest sleep (ended 2026-11-29T12:58:35.345Z): 7.35 h asleep, performance 69.0%, efficiency 80.17515%
 
-7-record averages: recovery 33.8%, HRV 57.3 ms, RHR 62.6 bpm, sleep 6.1 h
+7-record averages: recovery 40.2%, HRV 66.5 ms, RHR 61.2 bpm, sleep 6.4 h
 
 Recent workouts:
 - 2026-11-28T10:08:00.310Z cycling strain 19.105637 avgHR 150
@@ -15,7 +15,7 @@ Recent workouts:
 - 2026-11-24T14:15:00.600Z running strain 6.7761354 avgHR 122
 - 2026-11-24T13:11:00.600Z spin strain 11.288657 avgHR 136
 
-Latest day strain: 0.81838804 (cycle started 2026-11-29T03:36:58.026Z)
+Latest day strain: 0.8281364 (cycle started 2026-11-29T03:36:58.026Z)
 
 Note: today's recovery only exists after the athlete wakes and Whoop scores sleep.
 
