@@ -1,4 +1,4 @@
-# Whoop snapshot (UTC 2026-12-01 01:00)
+# Whoop snapshot (UTC 2026-12-01 01:30)
 
 Latest recovery (2026-11-30T10:58:49.996Z): score 89.0%, HRV 117.87312 ms, RHR 52.0 bpm
 Latest sleep (ended 2026-11-30T10:58:23.167Z): 6.92 h asleep, performance 78.0%, efficiency 89.18431%
