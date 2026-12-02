@@ -1,9 +1,9 @@
-# Whoop snapshot (UTC 2026-12-02 11:00)
+# Whoop snapshot (UTC 2026-12-02 11:30)
 
-Latest recovery (2026-12-01T12:31:08.651Z): score 95.0%, HRV 125.1546 ms, RHR 52.0 bpm
-Latest sleep (ended 2026-12-01T12:30:37.754Z): 7.79 h asleep, performance 81.0%, efficiency 87.77763%
+Latest recovery (2026-12-02T11:18:42.560Z): score 38.0%, HRV 60.6049 ms, RHR 59.0 bpm
+Latest sleep (ended 2026-12-02T11:18:18.692Z): 5.89 h asleep, performance 70.0%, efficiency 84.923485%
 
-7-record averages: recovery 57.5%, HRV 84.8 ms, RHR 58.2 bpm, sleep 6.7 h
+7-record averages: recovery 54.7%, HRV 81.4 ms, RHR 58.3 bpm, sleep 6.6 h
 
 Recent workouts:
 - 2026-12-02T01:42:41.933Z running strain 11.370714 avgHR 137
@@ -17,7 +17,7 @@ Recent workouts:
 - 2026-11-24T14:15:00.600Z running strain 6.7761354 avgHR 122
 - 2026-11-24T13:11:00.600Z spin strain 11.288657 avgHR 136
 
-Latest day strain: 14.374955 (cycle started 2026-12-01T03:37:07.773Z)
+Latest day strain: 0.16808337 (cycle started 2026-12-02T04:18:32.956Z)
 
 Note: today's recovery only exists after the athlete wakes and Whoop scores sleep.
 
@@ -44,7 +44,7 @@ Activities (Garmin via Intervals, newest first):
 
 Wellness by day (Whoop/Garmin via Intervals, newest first):
 - 2026-12-03: CTL 10 ATL 20 (form -10)
-- 2026-12-02: RHR 57, CTL 10 ATL 24 (form -13)
+- 2026-12-02: RHR 54, HRV 57.0, sleepScore 48.0, sleep 5.5 h, CTL 10 ATL 24 (form -13)
 - 2026-12-01: readiness 95.0, RHR 48, HRV 125.1546, SpO2 95.0, sleepScore 81.0, sleep 7.8 h, CTL 11 ATL 27 (form -17)
 - 2026-11-30: readiness 89.0, RHR 52, HRV 117.87312, SpO2 93.0, sleepScore 78.0, sleep 6.9 h, CTL 10 ATL 25 (form -15)
 - 2026-11-29: readiness 58.0, RHR 58, HRV 86.31794, SpO2 93.0, sleepScore 69.0, sleep 7.3 h, CTL 10 ATL 29 (form -19)
