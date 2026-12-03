@@ -1,4 +1,4 @@
-# Whoop snapshot (UTC 2026-12-02 22:38)
+# Whoop snapshot (UTC 2026-12-03 01:00)
 
 Latest recovery (2026-12-02T11:18:42.560Z): score 38.0%, HRV 60.6049 ms, RHR 59.0 bpm
 Latest sleep (ended 2026-12-02T11:18:18.692Z): 5.89 h asleep, performance 70.0%, efficiency 84.923485%
@@ -6,6 +6,7 @@ Latest sleep (ended 2026-12-02T11:18:18.692Z): 5.89 h asleep, performance 70.0%,
 7-record averages: recovery 54.7%, HRV 81.4 ms, RHR 58.3 bpm, sleep 6.6 h
 
 Recent workouts:
+- 2026-12-02T21:53:00.620Z swimming strain 9.176183 avgHR 113
 - 2026-12-02T01:42:41.933Z running strain 11.370714 avgHR 137
 - 2026-12-02T00:04:15.405Z weightlifting strain 10.889313 avgHR 83
 - 2026-11-28T10:08:00.310Z cycling strain 19.105637 avgHR 150
@@ -15,15 +16,15 @@ Recent workouts:
 - 2026-11-27T01:33:19.761Z cycling strain 13.97385 avgHR 147
 - 2026-11-26T20:31:12.458Z weightlifting strain 11.761089 avgHR 103
 - 2026-11-24T14:15:00.600Z running strain 6.7761354 avgHR 122
-- 2026-11-24T13:11:00.600Z spin strain 11.288657 avgHR 136
 
-Latest day strain: 4.0842724 (cycle started 2026-12-02T04:18:32.956Z)
+Latest day strain: 9.535131 (cycle started 2026-12-02T04:18:32.956Z)
 
 Note: today's recovery only exists after the athlete wakes and Whoop scores sleep.
 
 ## Intervals.icu (last 21 days)
 
 Activities (Garmin via Intervals, newest first):
+- 2026-12-02 17:10 Swim: 1.6 km, 40 min, 2:34/100m, avgHR 128 maxHR 149, load 19
 - 2026-12-01 20:40 VirtualRun (indoor): 5.0 km, 46 min, 9:06/km, avgHR 143 maxHR 152, load 33
 - 2026-12-01 19:03 WeightTraining: 0.0 km, 62 min, -, avgHR 83 maxHR 125, load 8
 - 2026-11-28 05:13 Ride: 30.2 km, 98 min, 18.3 km/h, avgHR 146 maxHR 185, load 74
@@ -43,8 +44,9 @@ Activities (Garmin via Intervals, newest first):
 - 2026-11-12 06:59 VirtualRide (indoor): 0.0 km, 31 min, -, avgHR 131 maxHR 139, load 17
 
 Wellness by day (Whoop/Garmin via Intervals, newest first):
-- 2026-12-03: CTL 10 ATL 20 (form -10)
-- 2026-12-02: readiness 38.0, RHR 59, HRV 60.6049, SpO2 91.0, sleepScore 70.0, sleep 5.9 h, CTL 10 ATL 24 (form -13)
+- 2026-12-04: CTL 10 ATL 20 (form -9)
+- 2026-12-03: CTL 10 ATL 23 (form -12)
+- 2026-12-02: readiness 38.0, RHR 54, HRV 60.6049, SpO2 91.0, sleepScore 70.0, sleep 5.9 h, CTL 11 ATL 26 (form -15)
 - 2026-12-01: readiness 95.0, RHR 52, HRV 125.1546, SpO2 95.0, sleepScore 81.0, sleep 7.8 h, CTL 11 ATL 27 (form -17)
 - 2026-11-30: readiness 89.0, RHR 52, HRV 117.87312, SpO2 93.0, sleepScore 78.0, sleep 6.9 h, CTL 10 ATL 25 (form -15)
 - 2026-11-29: readiness 58.0, RHR 58, HRV 86.31794, SpO2 93.0, sleepScore 69.0, sleep 7.3 h, CTL 10 ATL 29 (form -19)
@@ -52,4 +54,3 @@ Wellness by day (Whoop/Garmin via Intervals, newest first):
 - 2026-11-27: readiness 22.0, RHR 67, HRV 42.324623, SpO2 92.0, sleepScore 46.0, sleep 6.0 h, CTL 9 ATL 27 (form -18)
 - 2026-11-26: RHR 56, HRV 64.0, sleepScore 65.0, sleep 6.6 h, CTL 8 ATL 25 (form -17)
 - 2026-11-25: RHR 53, HRV 69.0, sleepScore 69.0, sleep 8.3 h, CTL 7 ATL 19 (form -12)
-- 2026-11-24: readiness 47.0, RHR 58, HRV 78.71518, SpO2 95.0, sleepScore 75.0, sleep 6.3 h, CTL 7 ATL 18 (form -11)
