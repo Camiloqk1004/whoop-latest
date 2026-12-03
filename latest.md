@@ -1,4 +1,4 @@
-# Whoop snapshot (UTC 2026-12-03 21:00)
+# Whoop snapshot (UTC 2026-12-03 23:28)
 
 Latest recovery (2026-12-03T12:46:24.914Z): score 45.0%, HRV 66.229195 ms, RHR 59.0 bpm
 Latest sleep (ended 2026-12-03T12:45:54.869Z): 7.63 h asleep, performance 82.0%, efficiency 91.32588%
@@ -17,11 +17,11 @@ Recent workouts:
 - 2026-11-27T01:33:19.761Z cycling strain 13.97385 avgHR 147
 - 2026-11-26T20:31:12.458Z weightlifting strain 11.761089 avgHR 103
 
-Latest day strain: 1.0143299 (cycle started 2026-12-03T04:21:53.450Z)
+Latest day strain: 1.2228478 (cycle started 2026-12-03T04:21:53.450Z)
 
 Note: today's recovery only exists after the athlete wakes and Whoop scores sleep.
 
-## Intervals.icu (last 21 days)
+## Intervals.icu (last 120 days)
 
 Activities (Garmin via Intervals, newest first):
 - 2026-12-02 20:01 VirtualRide (indoor): 22.5 km, 46 min, 29.5 km/h, avgHR 147 maxHR 162, 209 W, load 58
@@ -43,6 +43,12 @@ Activities (Garmin via Intervals, newest first):
 - 2026-11-14 05:30 Ride: 30.2 km, 94 min, 19.2 km/h, avgHR 143 maxHR 166, load 66
 - 2026-11-13 18:23 Workout: 0.0 km, 53 min, -, avgHR 167 maxHR 191, load 66
 - 2026-11-12 06:59 VirtualRide (indoor): 0.0 km, 31 min, -, avgHR 131 maxHR 139, load 17
+- 2026-11-09 15:35 WeightTraining: 0.0 km, 76 min, -, avgHR 125 maxHR 175, load 36
+- 2026-11-09 13:18 Swim: 0.8 km, 19 min, 2:17/100m, avgHR 131 maxHR 161, load 10
+- 2026-11-08 07:41 Run: 2.6 km, 21 min, 7:55/km, avgHR 140 maxHR 149, load 13
+- 2026-11-08 05:32 Ride: 30.3 km, 92 min, 19.6 km/h, avgHR 148 maxHR 174, load 71
+- 2026-11-07 19:26 WeightTraining: 0.0 km, 79 min, -, avgHR 89 maxHR 142, load 12
+- 2026-11-05 07:23 Run: 4.1 km, 20 min, 4:53/km, avgHR 148 maxHR 179, load 16
 
 Wellness by day (Whoop/Garmin via Intervals, newest first):
 - 2026-12-04: CTL 12 ATL 25 (form -14)
